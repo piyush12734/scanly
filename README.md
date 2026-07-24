@@ -4,7 +4,7 @@ A small web tool that audits any URL: fetches the page and reports HTTP status,
 response time, title, meta description, H1 count, images missing alt text, and
 approximate word count.
 
-Live: `<ADD YOUR RENDER URL HERE>`
+Live: [https://scanly-hvbp.onrender.com](https://scanly-hvbp.onrender.com)
 
 ## Setup
 
